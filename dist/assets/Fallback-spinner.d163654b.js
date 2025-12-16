@@ -1,1 +1,0 @@
-import{u as r,j as a}from"./index.c1c7fccd.js";const n=()=>{const{skin:s}=r();return a("div",{className:"fallback-spinner app-loader rounded-3",style:{backgroundColor:s==="dark"?"#283046":""},children:a("span",{className:"loader"})})};export{n as P};

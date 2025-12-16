@@ -1,122 +1,117 @@
 // ** I18n Imports
 import i18n from 'i18next'
-import Backend from 'i18next-http-backend'
 import { initReactI18next } from 'react-i18next'
-import LanguageDetector from 'i18next-browser-languagedetector'
 
-// ** Languages Imports
+// ** Import JSON translations directly
+import globalEn from '../../assets/data/locales/en/globalThis.json'
+import globalAr from '../../assets/data/locales/ar/globalThis.json'
 
-const globalAr = new URL('../../assets/data/locales/ar/global.json', import.meta.url).href
-const globalEn = new URL('../../assets/data/locales/en/global.json', import.meta.url).href
+import menuEn from '../../assets/data/locales/en/menu.json'
+import menuAr from '../../assets/data/locales/ar/menu.json'
 
-const menuEn = new URL('../../assets/data/locales/en/menu.json', import.meta.url).href
-const menuAr = new URL('../../assets/data/locales/ar/menu.json', import.meta.url).href
+import servicesEn from '../../assets/data/locales/en/services.json'
+import servicesAr from '../../assets/data/locales/ar/services.json'
 
-const servicesEn = new URL('../../assets/data/locales/en/services.json', import.meta.url).href
-const servicesAr = new URL('../../assets/data/locales/ar/services.json', import.meta.url).href
+import accommodationUnitsEn from '../../assets/data/locales/en/accommodationUnits.json'
+import accommodationUnitsAr from '../../assets/data/locales/ar/accommodationUnits.json'
 
-const accommodationUnitsAr = new URL('../../assets/data/locales/ar/accommodationUnits.json', import.meta.url).href
-const accommodationUnitsEn = new URL('../../assets/data/locales/en/accommodationUnits.json', import.meta.url).href
+import myStoreProfileEn from '../../assets/data/locales/en/myStoreProfile.json'
+import myStoreProfileAr from '../../assets/data/locales/ar/myStoreProfile.json'
 
-const myStoreProfileEn = new URL('../../assets/data/locales/en/myStoreProfile.json', import.meta.url).href
-const myStoreProfileAr = new URL('../../assets/data/locales/ar/myStoreProfile.json', import.meta.url).href
+import productsEn from '../../assets/data/locales/en/products.json'
+import productsAr from '../../assets/data/locales/ar/products.json'
 
-const productsEn = new URL('../../assets/data/locales/en/products.json', import.meta.url).href
-const productsAr = new URL('../../assets/data/locales/ar/products.json', import.meta.url).href
+import toursEn from '../../assets/data/locales/en/tours.json'
+import toursAr from '../../assets/data/locales/ar/tours.json'
 
-const toursEn = new URL('../../assets/data/locales/en/tours.json', import.meta.url).href
-const toursAr = new URL('../../assets/data/locales/ar/tours.json', import.meta.url).href
+import contactEn from '../../assets/data/locales/en/contact.json'
+import contactAr from '../../assets/data/locales/ar/contact.json'
 
-const contactEn = new URL('../../assets/data/locales/en/contact.json', import.meta.url).href
-const contactAr = new URL('../../assets/data/locales/ar/contact.json', import.meta.url).href
+import FAQEn from '../../assets/data/locales/en/FAQ.json'
+import FAQAr from '../../assets/data/locales/ar/FAQ.json'
 
-const FAQEn = new URL('../../assets/data/locales/en/FAQ.json', import.meta.url).href
-const FAQAr = new URL('../../assets/data/locales/ar/FAQ.json', import.meta.url).href
+import profileEn from '../../assets/data/locales/en/profile.json'
+import profileAr from '../../assets/data/locales/ar/profile.json'
 
-const profileEn = new URL('../../assets/data/locales/en/profile.json', import.meta.url).href
-const profileAr = new URL('../../assets/data/locales/ar/profile.json', import.meta.url).href
+import customerServiceEn from '../../assets/data/locales/en/customerService.json'
+import customerServiceAr from '../../assets/data/locales/ar/customerService.json'
 
-const customerServiceEn = new URL('../../assets/data/locales/en/customerService.json', import.meta.url).href
-const customerServiceAr = new URL('../../assets/data/locales/ar/customerService.json', import.meta.url).href
+import rateEn from '../../assets/data/locales/en/rate.json'
+import rateAr from '../../assets/data/locales/ar/rate.json'
 
-const rateEn = new URL('../../assets/data/locales/en/rate.json', import.meta.url).href
-const rateAr = new URL('../../assets/data/locales/ar/rate.json', import.meta.url).href
+import bookingEn from '../../assets/data/locales/en/booking.json'
+import bookingAr from '../../assets/data/locales/ar/booking.json'
 
-const bookingEn = new URL('../../assets/data/locales/en/booking.json', import.meta.url).href
-const bookingAr = new URL('../../assets/data/locales/ar/booking.json', import.meta.url).href
+import plansEn from '../../assets/data/locales/en/plans.json'
+import plansAr from '../../assets/data/locales/ar/plans.json'
 
-const plansEn = new URL('../../assets/data/locales/en/plans.json', import.meta.url).href
-const plansAr = new URL('../../assets/data/locales/ar/plans.json', import.meta.url).href
+// ** Detect saved language
+const savedLanguage = localStorage.getItem('i18nextLng') || 'en'
 
-const languages = {
-  en: {
-    global: globalEn,
-    menu: menuEn,
-    services: servicesEn,
-    accommodationUnits: accommodationUnitsEn,
-    myStoreProfile: myStoreProfileEn,
-    products: productsEn,
-    tours: toursEn,
-    contact: contactEn,
-    FAQ: FAQEn,
-    profile: profileEn,
-    customerService: customerServiceEn,
-    rate: rateEn,
-    booking: bookingEn,
-    plans: plansEn,
-  },
-  ar: {
-    global: globalAr,
-    menu: menuAr,
-    services: servicesAr,
-    accommodationUnits: accommodationUnitsAr,
-    myStoreProfile: myStoreProfileAr,
-    products: productsAr,
-    tours: toursAr,
-    contact: contactAr,
-    FAQ: FAQAr,
-    profile: profileAr,
-    customerService: customerServiceAr,
-    rate: rateAr,
-    booking: bookingAr,
-    plans: plansAr,
-  }
-}
-
+// ** Initialize i18n
 i18n
-
-  // Enables the i18next backend
-  .use(Backend)
-
-
-  // Enable automatic language detection
-  .use(LanguageDetector)
-
-  // Enables the hook initialization module
   .use(initReactI18next)
   .init({
-    lng: 'en',
+    resources: {
+      en: {
+        global: globalEn,
+        menu: menuEn,
+        services: servicesEn,
+        accommodationUnits: accommodationUnitsEn,
+        myStoreProfile: myStoreProfileEn,
+        products: productsEn,
+        tours: toursEn,
+        contact: contactEn,
+        FAQ: FAQEn,
+        profile: profileEn,
+        customerService: customerServiceEn,
+        rate: rateEn,
+        booking: bookingEn,
+        plans: plansEn,
+      },
+      ar: {
+        global: globalAr,
+        menu: menuAr,
+        services: servicesAr,
+        accommodationUnits: accommodationUnitsAr,
+        myStoreProfile: myStoreProfileAr,
+        products: productsAr,
+        tours: toursAr,
+        contact: contactAr,
+        FAQ: FAQAr,
+        profile: profileAr,
+        customerService: customerServiceAr,
+        rate: rateAr,
+        booking: bookingAr,
+        plans: plansAr,
+      }
+    },
+    lng: savedLanguage,
     fallbackLng: 'en',
-    ns: ['global', 'menu', 'services', 'accommodationUnits', 'myStoreProfile', 'products', 'tours', 'contact', 'FAQ', 'profile', 'customerService', 'rate', 'booking', 'plans'],
+    ns: [
+      'global',
+      'menu',
+      'services',
+      'accommodationUnits',
+      'myStoreProfile',
+      'products',
+      'tours',
+      'contact',
+      'FAQ',
+      'profile',
+      'customerService',
+      'rate',
+      'booking',
+      'plans'
+    ],
     defaultNS: 'global',
-    debug: false,
     keySeparator: false,
-    detection: {
-      order: ['localStorage', 'cookie', 'navigator'],
-      caches: ['localStorage']
-    },
-    backend: {
-      loadPath: (lng, ns) => languages[lng][ns]
-    },
-    react: {
-      useSuspense: false
-    },
     interpolation: {
-      escapeValue: false,
-      formatSeparator: ','
+      escapeValue: false
     }
   })
 
+// ** Handle RTL/LTR dynamically
 i18n.on('languageChanged', (lng) => {
   if (lng === 'ar') {
     document.documentElement.setAttribute('dir', 'rtl')
@@ -128,5 +123,3 @@ i18n.on('languageChanged', (lng) => {
 })
 
 export default i18n
-
-
