@@ -1,0 +1,18 @@
+{
+  "No tours match your search query and selected filters": "No tours match your search query and selected filters",
+  "No tours match your search query": "No tours match your search query",
+  "No tours match the selected filters": "No tours match the selected filters",
+  "No tours have been added yet": "No tours have been added yet",
+  "Tours": "Tours",
+  "Something went wrong while fetching Tours.": "Something went wrong while fetching Tours.",
+  "Add a new Tour": "Add a new Tour",
+  "Tour added successfully!": "Tour added successfully!",
+  "Tour updated successfully!": "Tour updated successfully!",
+  "Add Tour": "Add Tour",
+  "Edit Tour": "Edit Tour",
+  "Select start date": "Select start date",
+  "Select end date": "Select end date",
+  "Tour Details":"Tour Details",
+  "Failed to load tour details":"Failed to load tour details",
+   "Tour Status":"Tour Status"
+}

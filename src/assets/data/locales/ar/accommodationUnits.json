@@ -1,0 +1,16 @@
+{
+  "Accommodation Details": "تفاصيل الوحدة",
+  "Failed to load accommodation details": "فشل في تحميل تفاصيل الوحدة",
+  "No Accommodation Units match your search query and selected filters": "لا توجد وحدات إقامة تطابق بحثك والفلاتر المحددة",
+  "No Accommodation Units match your search query": "لا توجد وحدات إقامة تطابق بحثك",
+  "No Accommodation Units match the selected filters": "لا توجد وحدات إقامة تطابق الفلاتر المحددة",
+  "No Accommodation Units have been added yet": "لم تتم إضافة أي وحدات إقامة بعد",
+  "Something went wrong while fetching Accommodation Units.": "حدث خطأ أثناء جلب وحدات الإقامة.",
+  "Accommodation unit added successfully!": "تمت إضافة وحدة الإقامة بنجاح!",
+  "Accommodation unit updated successfully!": "تم تحديث وحدة الإقامة بنجاح!",
+  "Add Accommodation Unit": "إضافة وحدة إقامة",
+  "Edit Accommodation Unit": "تعديل وحدة إقامة",
+  "Unit Status": "حالة الوحدة",
+  "Add a new Accommodation Unit": "إضافة وحدة إقامة جديدة",
+  "Accommodation Unit":"وحدة الإقامة"
+}

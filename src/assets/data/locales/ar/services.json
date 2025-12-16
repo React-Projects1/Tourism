@@ -1,0 +1,14 @@
+{
+    "Service created successfully": "تم إنشاء الخدمة بنجاح",
+    "Add Service": "إضافة خدمة",
+    "Service Name": "اسم الخدمة",
+    "Enter service name": "أدخل اسم الخدمة",
+    "Something went wrong while fetching services.": "حدث خطأ أثناء جلب الخدمات.",
+    "Service updated successfully": "تم تحديث الخدمة بنجاح",
+    "Edit Service": "تعديل الخدمة",
+    "No Services match your search query": "لا توجد خدمات تطابق استعلام البحث",
+    "No Services have been added yet": "لم يتم إضافة أي خدمات بعد",
+    "Add a new Service": "إضافة خدمة جديدة",
+    "Something went wrong while fetching Services.": "حدث خطأ أثناء جلب الخدمات.",
+    "Service":"الخدمة"
+}

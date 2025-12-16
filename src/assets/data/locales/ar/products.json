@@ -1,0 +1,18 @@
+{
+  "No products match your search query and selected filters": "لا توجد منتجات تطابق بحثك والفلاتر المحددة",
+  "No products match your search query": "لا توجد منتجات تطابق بحثك",
+  "No products match the selected filters": "لا توجد منتجات تطابق الفلاتر المحددة",
+  "No products have been added yet": "لم تتم إضافة أي منتجات بعد",
+  "Products": "المنتجات",
+  "Add a new Product": "إضافة منتج جديد",
+  "Something went wrong while fetching Products.": "حدث خطأ أثناء جلب المنتجات.",
+  "Product added successfully!": "تمت إضافة المنتج بنجاح!",
+  "Product updated successfully!": "تم تحديث المنتج بنجاح!",
+  "Add Product": "إضافة منتج",
+  "Edit Product": "تعديل المنتج",
+  "Product Status": "حالة المنتج",
+  "Product Details": "تفاصيل المنتج",
+  "Failed to load product details": "فشل تحميل تفاصيل المنتج",
+  "Sold At": "تم بيعه في",
+  "Product": "المنتج"
+}

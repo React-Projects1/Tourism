@@ -1,0 +1,13 @@
+{
+    "Service created successfully":"Service created successfully",
+    "Add Service":"Add Service",
+    "Service Name":"Service Name",
+    "Enter service name":"Enter service name",
+    "Something went wrong while fetching services.":"Something went wrong while fetching services.","Service updated successfully":"Service updated successfully",
+    "Edit Service":"Edit Service",
+    "No Services match your search query":"No Services match your search query",
+    "No Services have been added yet":"No Services have been added yet",
+    "Add a new Service":"Add a new Service",
+    "Something went wrong while fetching Services.":"Something went wrong while fetching Services.",
+    "Service":"Service"
+}

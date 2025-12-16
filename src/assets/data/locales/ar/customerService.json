@@ -1,0 +1,8 @@
+{
+    "Customer Service List": "قائمة خدمة العملاء",
+    "No Customer Service entries match your search query and selected filters": "لا توجد طلبات خدمة عملاء تطابق عبارة البحث والفلاتر المحددة",
+    "No Customer Service entries match your search query": "لا توجد طلبات خدمة عملاء تطابق عبارة البحث",
+    "No Customer Service entries match the selected filters": "لا توجد طلبات خدمة عملاء تطابق الفلاتر المحددة",
+    "No Customer Service entries have been added yet": "لم يتم إضافة أي طلبات خدمة عملاء حتى الآن",
+    "Something went wrong while fetching Customer Service entries": "حدث خطأ أثناء جلب بيانات خدمة العملاء"
+}

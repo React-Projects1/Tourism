@@ -1,0 +1,16 @@
+{
+  "Accommodation Details": "Accommodation Details",
+  "Failed to load accommodation details": "Failed to load accommodation details",
+  "No Accommodation Units match your search query and selected filters": "No Accommodation Units match your search query and selected filters",
+  "No Accommodation Units match your search query": "No Accommodation Units match your search query",
+  "No Accommodation Units match the selected filters": "No Accommodation Units match the selected filters",
+  "No Accommodation Units have been added yet": "No Accommodation Units have been added yet",
+  "Something went wrong while fetching Accommodation Units.":"Something went wrong while fetching Accommodation Units.",
+  "Accommodation unit added successfully!":"Accommodation unit added successfully!",
+  "Accommodation unit updated successfully!":"Accommodation unit updated successfully!",
+  "Add Accommodation Unit":"Add Accommodation Unit",
+  "Edit Accommodation Unit":"Edit Accommodation Unit",
+  "Unit Status":"Unit Status",
+  "Add a new Accommodation Unit":"Add a new Accommodation Unit",
+  "Accommodation Unit":"Accommodation Unit"
+}

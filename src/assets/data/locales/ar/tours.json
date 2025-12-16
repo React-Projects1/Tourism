@@ -1,0 +1,18 @@
+{
+  "No tours match your search query and selected filters": "لا توجد رحلات تطابق بحثك والفلاتر المحددة",
+  "No tours match your search query": "لا توجد رحلات تطابق بحثك",
+  "No tours match the selected filters": "لا توجد رحلات تطابق الفلاتر المحددة",
+  "No tours have been added yet": "لم تتم إضافة أي رحلات بعد",
+  "Tours": "الرحلات",
+  "Something went wrong while fetching Tours.": "حدث خطأ أثناء جلب الرحلات.",
+  "Add a new Tour": "إضافة رحلة جديدة",
+  "Tour added successfully!": "تمت إضافة الرحلة بنجاح!",
+  "Tour updated successfully!": "تم تحديث الرحلة بنجاح!",
+  "Add Tour": "إضافة رحلة",
+  "Edit Tour": "تعديل الرحلة",
+  "Select start date": "اختر تاريخ البدء",
+  "Select end date": "اختر تاريخ الانتهاء",
+  "Tour Details": "تفاصيل الرحلة",
+  "Failed to load tour details": "فشل تحميل تفاصيل الرحلة",
+  "Tour Status": "حالة الرحلة"
+}

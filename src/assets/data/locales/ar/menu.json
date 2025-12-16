@@ -1,0 +1,13 @@
+{
+  "Something went wrong while fetching menu": "حدث خطأ أثناء جلب القائمة",
+  "No Menu added": "لم يتم إضافة أي قائمة",
+  "Our Menu": "قائمتنا",
+  "Add a new Menu": "إضافة قائمة جديدة",
+  "Menu added successfully!": "تمت إضافة القائمة بنجاح!",
+  "Menu item deleted successfully": "تم حذف عنصر القائمة بنجاح",
+  "Are you sure you want to delete this menu item?": "هل أنت متأكد أنك تريد حذف هذا العنصر من القائمة؟",
+  "Product marked as sold successfully": "تم وضع علامة بيع على المنتج بنجاح",
+  "Confirm Sell": "تأكيد البيع",
+  "Are you sure you want to mark this product as sold?": "هل أنت متأكد أنك تريد وضع علامة بيع على هذا المنتج؟",
+  "Sell": "بيع"
+}

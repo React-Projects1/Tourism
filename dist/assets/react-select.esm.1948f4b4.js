@@ -1,0 +1,1 @@
+import{u as a}from"./useStateManager-7e1e8489.esm.23f2cee7.js";import{r as o,j as s}from"./index.c1c7fccd.js";import{S}from"./Select-2497890d.esm.b440f249.js";var c=o.exports.forwardRef(function(e,r){var t=a(e);return s(S,{ref:r,...t})});const p=c;export{p as S};

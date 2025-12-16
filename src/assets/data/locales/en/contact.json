@@ -1,0 +1,30 @@
+{
+  "Value saved successfully": "Value saved successfully",
+  "Value updated successfully": "Value updated successfully",
+  "Value deleted successfully": "Value deleted successfully",
+  "Please enter a value first!": "Please enter a value first!",
+  "Contact & Social": "Contact & Social",
+  "Add a new type": "Add a new type",
+  "Something went wrong while fetching contacts": "Something went wrong while fetching contacts",
+  "No Contact added": "No Contact added",
+  "Enter": "Enter",
+  "Add":"Add",
+
+  "phone": "Phone",
+  "email": "Email",
+  "link": "Link",
+  "website": "Website",
+
+  "facebook": "Facebook",
+  "instagram": "Instagram",
+  "twitter": "Twitter",
+  "whatsapp": "WhatsApp",
+  "telegram": "Telegram",
+  "youtube": "YouTube",
+  "linkedin": "LinkedIn",
+  "address": "Address",
+  "fax": "Fax",
+  "snapchat": "Snapchat",
+  "tiktok": "TikTok",
+  "threads": "Threads"
+}
